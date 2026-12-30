@@ -1,6 +1,5 @@
 # Un-peu-de-djandjouya
 Plateforme de quiz social
-
 <!doctype html>
 <html lang="fr">
 <head>
